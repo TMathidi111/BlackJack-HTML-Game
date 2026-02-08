@@ -1,0 +1,41 @@
+h1{
+    color: goldenrod
+}
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/057/204/092/non_2x/poker-and-casino-table-background-in-green-color-vector.jpg");
+    background-size: cover;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+#message-el{
+    font-style: italic;
+}
+#startbutton{
+    color: #016f32;
+    width: 150px;
+    background-color: goldenrod;
+    /* border: none; */
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 5px 0 5px 0;
+}
+#newcard{
+    color: #016f32;
+    width: 150px;
+    background-color: goldenrod;
+    /* border: none; */
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 5px 0 5px 0;
+}
+#resetgame{
+    color: #016f32;
+    width: 150px;
+    background-color: goldenrod;
+    /* border: none; */
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 5px 0 5px 0;
+}
